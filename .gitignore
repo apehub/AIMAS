@@ -1,0 +1,32 @@
+# Binaries and build output
+bin/
+build/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Go workspace and profiling artifacts
+go.work
+go.work.sum
+coverage.out
+*.coverprofile
+*.prof
+
+# Dependency and vendoring output
+vendor/
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Environment files
+.env
+.env.*
+!.env.example
